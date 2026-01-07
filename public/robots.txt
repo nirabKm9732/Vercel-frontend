@@ -1,0 +1,22 @@
+# AROGYAM Robots.txt
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Disallow admin and private routes
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /profile/
+Disallow: /settings/
+
+# Allow important pages
+Allow: /doctors
+Allow: /medicines
+Allow: /lab-tests
+Allow: /about
+Allow: /contact
+Allow: /faq
+Allow: /blog
+
+# Sitemap location
+Sitemap: https://healthcare-platform.com/sitemap.xml
